@@ -86,6 +86,30 @@ const projects = [
 
     imagePosition: "object-top",
   },
+  {
+    number: "04",
+
+    title: "E-commere system for my business",
+
+    category: "Full Stack Web Application",
+
+    description:
+      "A digital restaurant web app of my business where the admin can track the inventory, sales and stocks and users can search for their desired products,",
+
+    tech: [
+      "React",
+      "Firebase",
+      "Firestore",
+    ],
+
+    // public/menu.png
+    image: "/soleve.png",
+
+    url:
+      "https://soleve-pi.vercel.app/",
+
+    imagePosition: "object-top",
+  },
 ];
 
 /* =========================================
