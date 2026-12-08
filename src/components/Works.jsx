@@ -94,7 +94,7 @@ const projects = [
     category: "Full Stack Web Application",
 
     description:
-      "A digital restaurant web app of my business where the admin can track the inventory, sales and stocks and users can search for their desired products,",
+      "A web app of my business where the admin can track the inventory, sales and stocks and users can search for their desired products,",
 
     tech: [
       "React",
